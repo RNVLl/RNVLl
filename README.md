@@ -11,7 +11,7 @@
 
 - 📫 How to reach me **@b0mbduar on instagram :P**
 
-- ⚡ Fun fact **I love turning dark aesthetics into art, A little artist lost in a world of code**
+- ⚡ Fun fact **I love turning dark aesthetics into art, I'm a little artist lost in a world of code**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
